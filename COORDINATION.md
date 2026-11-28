@@ -20,3 +20,7 @@
 ## 2026-11-28 — Official Incident Report social style
 - Approved default copy/share caption: Department of Musical Misconduct, Official Incident Report, full dynamic question as CASE, selected answer as EVIDENCE, humorous verdict/sentence, shorter mobile-friendly dividers, and direct clickable generator URL. Commit `46e9e4fd94d67edc476d9931f04a785f986bd012`.
 - Verified caption and its copy/share wiring on main. Live deployment and Facebook rendering still need testing. No meme image layout changes.
+
+## 2026-11-28 — Rename to Karaoke Confessions
+- The Karaoke Fix is reserved for the KA newsletter. Generator renamed Karaoke Confessions, tagline: Confess your musical misconduct. New canonical page `karaoke-confessions.html` (`f808d3d067ab21d50de0a7dfa9c75344a20d9523`); homepage navigation and card updated (`0042ddd5859d04078cbaf069f9e2395bc381a70a`). Legacy `karaoke-fix.html` redirects to the new page (`047d04a59a1fe45fd29b12c06d461d334f9c168d`) so previously shared generator links continue working after deployment. Reserve a distinct newsletter URL when implementing it.
+- Updated page, meme title, filenames, sharing caption URL and button wording; preserved all 50 questions, response bank and incident report style. Verified title, canvas branding, caption URL, two homepage links, redirect and question count via main readback. Public deployment and mobile behavior remain unverified.
