@@ -16,3 +16,7 @@
 ## 2026-11-28 — Social sharing
 - Added prominent Copy Facebook Post (question, answer, invitation, direct clickable generator URL and hashtags), Share Meme + Link (native image and caption where supported), Copy Image and Save Image. Manual text fallback retained. Commit `76bef7e4fa5698fc0daf8cacf23a10db6f1b3096`.
 - Verified source readback of all sharing paths. Facebook and other target apps may discard shared text; copy/paste caption separately and attach image in that case. A URL printed in PNG pixels is not clickable. Public deployment and Pixel/Facebook behavior not yet verified.
+
+## 2026-11-28 — Official Incident Report social style
+- Approved default copy/share caption: Department of Musical Misconduct, Official Incident Report, full dynamic question as CASE, selected answer as EVIDENCE, humorous verdict/sentence, shorter mobile-friendly dividers, and direct clickable generator URL. Commit `46e9e4fd94d67edc476d9931f04a785f986bd012`.
+- Verified caption and its copy/share wiring on main. Live deployment and Facebook rendering still need testing. No meme image layout changes.
