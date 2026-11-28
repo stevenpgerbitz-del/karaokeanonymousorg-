@@ -12,3 +12,7 @@
 - Compact answer cards, full question heading and question picker, collapsible custom answer, Another Fix / Surprise Me buttons, Create My Meme modal; distinct punchlines per spin and official seal geometry on canvas.
 - Reused the exact assessment masthead and navigation HTML and matching styles (commit `3f9f7c218c96684f893aeb19946bc0252f756b24`); moved tool title below shared site header. Verified identical header/nav source, 50 questions and modal controls on main. No other site pages changed in this commit.
 - Next: refresh public page on Pixel, compare masthead against assessment screenshot, verify question and answer selection, modal scrolling and PNG sharing. Public deployment and browser behavior not verified for this revision. Answer bank remains combinatorial.
+
+## 2026-11-28 — Social sharing
+- Added prominent Copy Facebook Post (question, answer, invitation, direct clickable generator URL and hashtags), Share Meme + Link (native image and caption where supported), Copy Image and Save Image. Manual text fallback retained. Commit `76bef7e4fa5698fc0daf8cacf23a10db6f1b3096`.
+- Verified source readback of all sharing paths. Facebook and other target apps may discard shared text; copy/paste caption separately and attach image in that case. A URL printed in PNG pixels is not clickable. Public deployment and Pixel/Facebook behavior not yet verified.
