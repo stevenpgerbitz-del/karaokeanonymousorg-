@@ -24,3 +24,22 @@
 ## 2026-11-28 — Rename to Karaoke Confessions
 - The Karaoke Fix is reserved for the KA newsletter. Generator renamed Karaoke Confessions, tagline: Confess your musical misconduct. New canonical page `karaoke-confessions.html` (`f808d3d067ab21d50de0a7dfa9c75344a20d9523`); homepage navigation and card updated (`0042ddd5859d04078cbaf069f9e2395bc381a70a`). Legacy `karaoke-fix.html` redirects to the new page (`047d04a59a1fe45fd29b12c06d461d334f9c168d`) so previously shared generator links continue working after deployment. Reserve a distinct newsletter URL when implementing it.
 - Updated page, meme title, filenames, sharing caption URL and button wording; preserved all 50 questions, response bank and incident report style. Verified title, canvas branding, caption URL, two homepage links, redirect and question count via main readback. Public deployment and mobile behavior remain unverified.
+
+## 2026-11-28 — The Karaoke Fix newsletter roadmap
+- Founder wants the newsletter ideas recorded so they are not lost. This is a future project/roadmap, not approval to build or launch the newsletter immediately.
+- Name: **The Karaoke Fix**, the official Karaoke Anonymous newsletter. Keep separate from Karaoke Confessions (the existing meme/confession generator). Proposed tagline: "Your monthly dose of musical misconduct." Closing motto: "Once an addict, always an addict." Voice: humorous, welcoming, mock-official KA style; promote the broader karaoke community and sister project Addicted to Karaoke (A2K).
+- Early-stage approach: audience growth is slow, so do not depend on subscriber counts, reader submissions, or nominations to start. Publish a free web-based magazine/occasional edition first, share articles and issue links on Facebook, and let content help attract readers. No rigid release deadline initially. Proposed inaugural edition: **The First Fix**; possible opening headline: "Recovery Has Been Postponed."
+- Content available from day one:
+  - **From the Chief Karaoke Officer:** personal editorial and hosting memories from Founder; verify details with him before publishing.
+  - **Hidden Karaoke Gems / Adventures in Karaoke:** unusual venues and their stories, e.g. the Fortville, Indiana speakeasy karaoke behind an ice cream shop at The Kitchen on Main (The KOM).
+  - **Karaoke Through the Years:** history, CD+G, LaserDiscs, songbooks, evolution of hosting technology.
+  - **The A2K Report / Karaoke Community Report:** new venues, states, verified counts, milestones and community growth; use current A2K data at publication time.
+  - **Song of the Month / Name That Tune:** song facts and an original trivia challenge with answers on KA.
+  - **Department of Musical Misconduct:** humorous articles, original memes and mock incident reports.
+  - **Monthly Prescription:** playful karaoke-related challenges; no genuine medical advice.
+  - **What's New:** new KA/A2K games, tools, features and updates.
+- Add community-dependent sections when participation is sufficient: Confession of the Month (permission to share), Karaoke Addict of the Month, KJ Spotlight (interview/permission as appropriate), venue/KJ/reader nominations and real community stories. Do not fabricate submissions or pretend an audience exists.
+- Future publishing workflow: dedicated newsletter page and archive on karaokeanonymous.org, individual issue URLs, Facebook issue announcements, optional free email opt-in and unsubscribe controls once useful. First Friday of each month is a suggested later cadence, not a commitment. No paid subscription requirement. Preserve the current legacy karaoke-fix.html redirect to Karaoke Confessions unless a safe URL migration is explicitly agreed; select a distinct newsletter path.
+- Possible opt-in confirmation copy: "Your prescription has been approved. You will receive one dose of The Karaoke Fix every month. Side effects may include spontaneous singing, excessive song requests and an inability to go home after your last song." Only promise monthly delivery once that cadence exists.
+- Editorial design direction: vintage cream/navy/gold KA identity, retro microphone and publication-style masthead, volume/issue/date labels. Keep mobile reading comfortable and accessible. No email provider, signup database, automation, website design, or release date selected yet. Next step when Founder is ready: outline and draft The First Fix, review before building/publishing.
+
