@@ -43,3 +43,7 @@
 - Possible opt-in confirmation copy: "Your prescription has been approved. You will receive one dose of The Karaoke Fix every month. Side effects may include spontaneous singing, excessive song requests and an inability to go home after your last song." Only promise monthly delivery once that cadence exists.
 - Editorial design direction: vintage cream/navy/gold KA identity, retro microphone and publication-style masthead, volume/issue/date labels. Keep mobile reading comfortable and accessible. No email provider, signup database, automation, website design, or release date selected yet. Next step when Founder is ready: outline and draft The First Fix, review before building/publishing.
 
+
+## 2026-11-30 — The Soundtrack of You beta
+- Founder approved publishing under KA domain. Added `personality-soundtrack.html` to main (`2d7124bc5135fda62b40a3688923cd88d56274d8`); homepage nav and Literature & Resources card (`b7c5200493c92afad2039963e184589b5c9f8f23`). Share text uses https://karaokeanonymous.org/personality-soundtrack.html directly.
+- 76 songs, 16 keyword groups, weighted personality/current circumstances/wishes, optional genre, basic negation handling, reroll, matching humor, copy and native share. Browser-only, no AI/API cost or input collection. Preview branch retained. JavaScript syntax and sample matching checked; live deployment and mobile share still need verification. Next: test on Pixel and expand catalog based on feedback.
