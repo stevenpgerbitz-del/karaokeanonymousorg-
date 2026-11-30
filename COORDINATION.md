@@ -43,3 +43,9 @@
 - Possible opt-in confirmation copy: "Your prescription has been approved. You will receive one dose of The Karaoke Fix every month. Side effects may include spontaneous singing, excessive song requests and an inability to go home after your last song." Only promise monthly delivery once that cadence exists.
 - Editorial design direction: vintage cream/navy/gold KA identity, retro microphone and publication-style masthead, volume/issue/date labels. Keep mobile reading comfortable and accessible. No email provider, signup database, automation, website design, or release date selected yet. Next step when Founder is ready: outline and draft The First Fix, review before building/publishing.
 
+
+
+## 2026-11-30 — The Soundtrack of You (preview only)
+- Added `personality-soundtrack.html` on `personality-soundtrack-preview`; main and live homepage unchanged. Department of Musical Personality Studies, navy/cream/gold design, three songs: Who You Are, What Your Soul Needs, Your Karaoke Alter Ego.
+- 76 curated songs, 16 keyword groups, weighted personality/current situation/wishes, optional genre, basic negation handling, reroll avoiding preceding picks where possible, playful diagnosis/treatment/side effects, copy and native sharing. Local rule-based matching, not AI; no API cost or collection of input text. Small library and literal keyword matching limit nuance; weak results explicitly marked. Share caption points to KA homepage while preview is private from live navigation.
+- Tested matching engine with organized/adventurous, persistent/creative, quiet/heartbreak, country genre, negation and unrecognized input. Browser rendering and Pixel sharing not verified. Next: Founder tests preview, reviews matching quality and design, then approve merge and homepage navigation; expand catalog or evaluate AI backend if needed.
