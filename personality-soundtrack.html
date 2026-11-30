@@ -25,6 +25,7 @@ function select(input,excluded=[]){
  if(p.quiet)need.confidence+=1;
  const stage=Object.fromEntries(keys.map(k=>[k,(p[k]||0)*3+(w[k]||0)+(n[k]||0)]));
  if(p.quiet)stage.confidence+=3;
+ stage.organized *= .35; stage.stress *= .65; stage.loud *= 1.5; stage.adventure *= 1.5;
  const matched=Object.keys(p).concat(Object.keys(n),Object.keys(w));
  const unique=[...new Set(matched)];
  const chosen=[];
